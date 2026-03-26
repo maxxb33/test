@@ -1,0 +1,135 @@
+/* Maxxwell Barber's CSS Print file */
+
+
+body {
+font-family: verdana, arial, sans-serif;
+font-size: 12pt;
+line-height: 1.5;
+margin: 0;
+padding: 0;
+}
+
+h1, h2, h3 {font-family: georgia, garamond, serif;
+font-weight: normal; }
+
+h1 {font-size: 160%;}
+h2 {font-size: 130%;}
+h3 {font-size: 120%;}
+h4 {font-size: 110%;}
+
+p, h1, h2, ol, ul {
+margin-top: 0;
+margin-bottom: 1pt;
+}
+
+ol {
+padding-left:0;
+margin-left: 30pt;
+}
+
+img {
+padding: 4pt;
+border: 1pt solid black;
+background-color: white; }
+
+a {
+color: #8c5900;
+font-weight: bold;
+text-decoration: none;
+border-bottom: 1pt solid #898989;
+padding-bottom: 1pt; }
+
+a:visited { color: #4a2885; }
+a:hover, a:focus, a:active { background-color: #fff5e8; color:
+#800080; border-bottom-color: #fdebcf; }
+
+div#wrapper {
+width: 728px;
+margin-left:auto;
+margin-right: auto;
+margin-top: 10pt;
+margin-bottom: 10pt;
+background-color: #f08080;
+background-repeat: repeat-y;
+background-position: left top;
+background-attachment: scroll;
+border: 2pt dotted black;
+}
+
+header {
+height: 90pt;
+margin-bottom: 20pt; }
+
+header h1, header p {
+text-indent: -9999999pt; }
+
+
+article {
+	width: 500pt;
+	padding-left: 10pt; }
+
+nav {	display:none;
+width: 200pt;
+	padding-right: 5pt; }
+
+footer {clear: both;
+	padding: 10pt;
+	font-size: 75%;
+	height: 1%;
+	background-color: #0000ff;
+	color: #ffffff;
+	border-top: 2pt dotted #464646; }
+
+footer p { margin-bottom: 0; }
+footer a:link {color: yellow; }
+footer a:hover, footer a:focus, footer a:active {background-color: transparent;
+border: none; }
+
+nav ul {list-style-type: none;
+border: 1pt solid #aabadd;
+margin-left: 0;
+padding-left: 5pt;
+border-bottom: none;
+display: block;
+line-height: 2;
+height: 1%; }
+
+nav a {display: block;
+background: #ebecf6;
+padding-left: 1pt;
+line-height: 2;
+border-bottom-color: #aabadd;
+height: 1%; }
+
+nav a:hover {background-color: white; }
+
+nav li {display: inline; }
+
+table {border: 1pt solid black; }
+caption {display: none; }
+
+thead {color: white;
+background-color: #cccccc;
+text-align: left; }
+
+tbody {font-family: georgia, serif;
+font-size: 90%; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
